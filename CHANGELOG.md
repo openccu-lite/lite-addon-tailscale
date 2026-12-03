@@ -1,5 +1,9 @@
 # Changelog
 
+## [0.1.4] - 2026-12-03
+
+- Tailscale client 1.106.3 (the embedded `tailscale.com` module; released by the release-following workflow).
+
 ## [0.1.3] - 2026-11-13
 
 - Tailscale client 1.104.7 (the embedded `tailscale.com` module; released by the release-following workflow).
